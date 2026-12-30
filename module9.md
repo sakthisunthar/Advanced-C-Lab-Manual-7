@@ -12,12 +12,22 @@ Algorithm:
 7.	Use the display function to visualize the stack's contents
  
 Program:
+```
 
-//type your code here
+int stack[40],top,i;
+void display()
+{
+    for(i=top;i>=0;i--)
+       {
+           printf("%.1f\n",stack[i]);
+       }
+}
+```
 
 Output:
 
-//paste your output here
+<img width="447" height="560" alt="722660328-634b0da4-419d-4760-8af2-f2083258ef23" src="https://github.com/user-attachments/assets/d1bdb79d-d342-4ad1-aa18-9a16e5b2ec54" />
+
 
 
 
@@ -35,12 +45,26 @@ Algorithm:
 4.	Call the push function as needed.
  
 Program:
-
-//type your code here
+```
+int size=3,top=1;
+float stack[40];
+void push (float data)
+{
+    if (top==size-1 )
+    {
+        printf("stack is full\n");      
+    }
+    else
+    {
+        top ++;
+        stack[top] = data;
+    }
+}
+```
 
 Output:
 
-//paste your output here
+<img width="675" height="561" alt="722660749-5e6ed986-cb00-4b28-9121-fd8dbb4c5b43" src="https://github.com/user-attachments/assets/a068549b-b2fa-4772-ab9f-81876c3d2b18" />
 
 
 
@@ -62,11 +86,30 @@ Algorithm:
  
 Program:
 
-//type your code here
+```
+int queue[50], rear, front,i;
+void display()
+{
+    if(front==-1)
+    {
+        printf("No elements to display");     
+    }
+    else
+    {
+        for(i=front;i<=rear;i++)
+        {
+            printf("%d ",queue[i]);    
+        }  
+    }
+}
+```
+
+
 
 Output:
 
-//paste your output here
+<img width="787" height="567" alt="722660999-d6beef8d-1ad5-45d6-bfae-5a172f9497ce" src="https://github.com/user-attachments/assets/ce757244-74b3-4a89-8045-8277ad3c2659" />
+
 
 
 Result:
@@ -85,12 +128,28 @@ Algorithm:
 4.	Call the enqueue function as needed.
 
 Program:
+```
+int size=4, rear=-1, front=-1; 
+float queue[50];
+void enqueue(float data)
+{
+    if(rear<size)
+    {
+        if(front==-1)
+        {
+            front=0;
+        }
+        rear=rear+1;
+        queue[rear]=data;
+        
+    }
+}
 
-//type your code here
-
+```
 Output:
 
-//paste your output here
+<img width="836" height="452" alt="722661458-6c57f22a-3593-4255-baf8-b860a089fe32" src="https://github.com/user-attachments/assets/698fd30e-8ece-41cd-aaab-b0eae1dd2f89" />
+
 
 Result:
 Thus, the program to insert elements in queue using array is verified successfully.
@@ -120,12 +179,23 @@ o	After deletion, check if the front pointer has passed the rear pointer (front 
 
 
 Program:
-
-//type your code here
-
+```
+int front, rear;
+void dequeue()
+{
+    if(front==-1&&rear==-1)
+    printf("Queue Underflow.");
+    else if(front==rear)
+    front=rear=-1;
+    else{
+        front=front+1;
+    }
+}
+```
 Output:
 
-//paste your output here
+<img width="846" height="582" alt="722661733-2400b50d-fcf6-4df0-823e-5133478627d6" src="https://github.com/user-attachments/assets/36f5282f-d976-4b24-a0cb-021a3832a918" />
+
 
 
 Result:
